@@ -16,7 +16,9 @@ const Hero = () => {
       <div className={styles.heroContent}>
         <h1>REAL TIME SUPPLY CHAIN</h1>
         <p>Shop Smarter</p>
-        <button className={styles.button}>Start Shopping</button>
+        <a href="/all-products" className={styles.button}>
+          Start Shopping
+        </a>
       </div>
     </div>
   );
